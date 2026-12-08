@@ -1,0 +1,14 @@
+@echo off
+chcp 65001 >nul
+set PYTHONUTF8=1
+title 菲比皮肤安装
+cd /d "%~dp0"
+if not exist "%~dp0Runtime\python.exe" (
+ echo 缺少随包运行环境，请先完整解压压缩包。
+ pause
+ exit /b 1
+)
+"%~dp0Runtime\python.exe" "%~dp0install.py" install
+echo.
+echo 按任意键关闭此窗口。
+pause >nul

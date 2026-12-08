@@ -2,9 +2,13 @@
 
 把《鸣潮》的菲比带进《边狱巴士》，替换憎恶堂吉诃德的战斗外观和招式特效。
 
-[下载 v0.4.0 测试版](https://github.com/Yindfeng/limbus-phoebe/releases/tag/v0.4.0-beta)
+[下载 v0.4.2 独立安装包](https://github.com/Yindfeng/limbus-phoebe/releases/tag/v0.4.2)
 
-下载后按 ZIP 内的说明安装或卸载。需要 BepInEx 6 的 IL2CPP 版和 Python 3.10 或更新版本。文件安装和还原已测试，游戏内加载待验证。
+适用于 Windows Steam 版。这是预编译缓存资源包，无需 BepInEx、皮肤管理器，也无需额外安装 Python 或编译器。
+
+完整解压，把 Installer 改名为 Installer.bat 后双击运行；卸载使用 Uninstaller.bat。安装时选择 Unity 缓存目录，可选安装语音。请保留安装目录中的 Backup，资源版本不匹配时不要强制覆盖。
+
+作者：wind。
 
 ## 宣传图
 

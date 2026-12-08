@@ -1,0 +1,14 @@
+{
+  "version": "0.4.0",
+  "mod": "Phoebe",
+  "steam_build": "27030324",
+  "visual_files": [
+    {
+      "relative_cache_path": "e6b081766c20bd8f57b6c07e172c0e5c/0cc958d17d6e9898ae11bf32ff497624/__data",
+      "payload": "phoebe.delta",
+      "source_sha256": "d3db6a20efca96ea3d2e6836f1d352da59a160008fb50607ada2b920f3fe3078",
+      "target_sha256": "95434d41a8e11863ed523947d08ac8a2f4f2664853cfb00640092eefe8c8dc0c",
+      "payload_sha256": "4b96a988086f4fd36f818e03a3a06bdfd9cc7f8f75c08fd1effa2d3237fc33ae"
+    }
+  ]
+}

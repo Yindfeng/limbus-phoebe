@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>10.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <Mod Condition="'$(Mod)' == ''">Phoebe</Mod>
+    <AssemblyName>Limbus.$(Mod).Preloader</AssemblyName>
+    <DefineConstants Condition="'$(Mod)' == 'Megumin'">$(DefineConstants);MEGUMIN</DefineConstants>
+  </PropertyGroup>
+  <Target Name="CheckBepInEx" BeforeTargets="ResolveReferences">
+    <Error Condition="'$(Mod)' != 'Phoebe' And '$(Mod)' != 'Megumin'"
+           Text="Mod must be Phoebe or Megumin." />
+    <Error Condition="!Exists('$(BepInExCore)/BepInEx.Preloader.Core.dll') Or !Exists('$(BepInExCore)/BepInEx.Core.dll')"
+           Text="Set BepInExCore to the official Windows x64 BepInEx 6 Unity IL2CPP BepInEx/core directory." />
+    <Error Condition="!Exists('$(FrameworkRuntime)/System.Runtime.dll')" Text="Set FrameworkRuntime to an installed .NET 6+ runtime compatible with this BepInEx build." />
+  </Target>
+  <ItemGroup>
+    <Reference Include="$(FrameworkRuntime)/*.dll" Private="false" />
+    <Reference Include="BepInEx.Core" HintPath="$(BepInExCore)/BepInEx.Core.dll" Private="false" />
+    <Reference Include="BepInEx.Preloader.Core" HintPath="$(BepInExCore)/BepInEx.Preloader.Core.dll" Private="false" />
+  </ItemGroup>
+</Project>
+
+

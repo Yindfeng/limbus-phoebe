@@ -1,0 +1,15 @@
+Required Notice: Copyright (c) 2026 skadi00147
+
+Offline mesh-format implementation reference:
+https://github.com/skadi00147/Limbus-10314-Doubao/tree/c28ec9bf2386f3fb1feb2515d12816193344dc8d
+PolyForm Noncommercial License 1.0.0
+https://polyformproject.org/licenses/noncommercial/1.0.0/
+
+No skin images from that repository are distributed here.
+Phoebe and Wuthering Waves rights belong to Kuro Games and respective rightsholders.
+Limbus Company and its characters belong to Project Moon and respective rightsholders.
+This fanwork is unofficial, noncommercial, and AI-assisted.
+
+Voice recordings: original Wuthering Waves / Kuro Games voice assets, not AI-generated.
+Public acquisition source: https://wuwa.huijiwiki.com/wiki/分类:菲比的语音
+The wiki text license is not represented as a separate license for the audio.
